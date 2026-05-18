@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Datos grandes (opcional, si los tienes en otro lado)
+# data/*.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
